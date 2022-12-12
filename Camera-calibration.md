@@ -40,7 +40,40 @@ To do so, use the `Circle`, `Square` or `Pen` tools to draw masks directly on th
 
 The action of 'wanding' allows calibration of the cameras. The 'wand' is made of 3 markers positioned at a known distance which will allow Motive to identify where the cameras are positioned in the space.
 
-1. 
+1. Grab the wand 
+(it's the wooden item that is usually stored next to the suits)
 
-# 3. Setting ground floor
+<img width="1329" alt="image" src="https://user-images.githubusercontent.com/51993947/207141921-1ea62ceb-a897-47c1-8282-4bbc85fc97fb.png">
+
+2. Click on `Start wanding`
+
+<img width="257" alt="image" src="https://user-images.githubusercontent.com/51993947/207142051-fcb5b065-b802-4e9a-a518-30db2d0f9b5c.png">
+
+3. Move the wand around the room by slowly drawing infinite signs in the air. The objective is to cover as much space as possible, like you are trying to paint the space with the wand. The Camera Preview will show you which areas have been covered and indicate where you need to spend more time. You can identify which camera number needs some attention.
+
+You also want to pay attention to the panel on the bottom left, until it turns green and shows at least `High`
+
+<img width="1047" alt="image" src="https://user-images.githubusercontent.com/51993947/207142785-0d9a8da2-052b-4285-b488-713d22d1f89c.png">
+
+
+4. Once finished, click on `Calculate` and then `Apply Calibration`
+
+<img width="259" alt="image" src="https://user-images.githubusercontent.com/51993947/207143897-f20793c9-5fc1-4bad-8601-ec3d1769cdf5.png">
+
+
+
+# 3. Setting the ground floor
+
+This step sets the ground level and the right orientation for the room. It also uses a set of 3 markers at a known distance.
+
+1. Grab the metal object that has 3 markers at an angle and place it in the middle of the room.
+Pay attention to the position of the Z axis, this will become the reference for the Z axis in the perspective room and for the measured data.
+
+<img width="1158" alt="image" src="https://user-images.githubusercontent.com/51993947/207144371-01489440-6aeb-4047-9384-d85429883904.png">
+
+
+2. In the `Ground Plane` tab, click on `Set Ground Plane`
+
+<img width="249" alt="image" src="https://user-images.githubusercontent.com/51993947/207144535-0dd94547-b41d-4745-b1a8-e5dcf17fdd7c.png">
+
 
