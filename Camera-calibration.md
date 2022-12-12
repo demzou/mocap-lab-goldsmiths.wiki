@@ -4,7 +4,8 @@ Calibration is usually only necessary when "something goes wrong" in the capture
 ### What to look for to make sure the previous calibration is still good to use:
 * The cameras displayed in the `Perspective View` seem in the right location. No cameras on the ground or misplaced, good spatial distribution, cameras aligned with the ground plane.
 * When there are no markers in the space, no additional light sources are visible in the `Camera Preview`. This can happen when there are shiny objects in the room or light coming from the window.
-* When tracking an object or a human, the tracking seems to be fairly smooth
+* When tracking an object or a human, the tracking seems to be fairly smooth.  
+
 
 
 ![Capture7-withcomments](https://user-images.githubusercontent.com/51993947/207135391-e61dd356-682d-415e-a4b8-9beb4b8fb921.PNG)
@@ -58,7 +59,12 @@ You also want to pay attention to the panel on the bottom left, until it turns g
 
 4. Once finished, click on `Calculate` and then `Apply Calibration`
 
-<img width="259" alt="image" src="https://user-images.githubusercontent.com/51993947/207143897-f20793c9-5fc1-4bad-8601-ec3d1769cdf5.png">
+<img width="259" alt="image" src="https://user-images.githubusercontent.com/51993947/207143897-f20793c9-5fc1-4bad-8601-ec3d1769cdf5.png">   
+
+
+A demonstration of the Wanding process can be seen in this tutorial by Optitrak. Please note that the UI looks slightly different but you can see how the operator goes around the room.
+
+<iframe width="200" height="112" src="https://www.youtube.com/embed/cNZaFEghTBU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 
