@@ -6,7 +6,7 @@ Calibration is usually only necessary when "something goes wrong" in the capture
 * When there are no markers in the space, no additional light sources are visible in the `Camera Preview`. This can happen when there are shiny objects in the room or light coming from the window.
 * When tracking an object or a human, the tracking seems to be fairly smooth
 
-![](https://ibb.co/k5jNNH3)
+![Alt](https://drive.google.com/file/d/1NS69o2kn452DkcO5LzvW5BtuE9Zv5FUm/view?usp=share_link)
 
 **If any of the above doesn't seem right, you should be doing a new calibration as follow**
 
