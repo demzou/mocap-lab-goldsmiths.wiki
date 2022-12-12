@@ -1,4 +1,4 @@
-## When to do a new room and camera calibration?
+## When to do a new camera calibration?
 Calibration is usually only necessary when "something goes wrong" in the capture or with the camera setup. 
 
 ### What to look for to make sure the previous calibration is still good to use:
