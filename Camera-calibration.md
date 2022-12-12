@@ -62,9 +62,7 @@ You also want to pay attention to the panel on the bottom left, until it turns g
 <img width="259" alt="image" src="https://user-images.githubusercontent.com/51993947/207143897-f20793c9-5fc1-4bad-8601-ec3d1769cdf5.png">   
 
 
-A demonstration of the Wanding process can be seen in this tutorial by Optitrak. Please note that the UI looks slightly different but you can see how the operator goes around the room.
-
-<iframe width="200" height="112" src="https://www.youtube.com/embed/cNZaFEghTBU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+A demonstration of the Wanding process can be seen in this tutorial by Optitrak. Please note that the UI looks slightly different but you can see how the operator goes around the room. https://www.youtube.com/watch?v=cNZaFEghTBU
 
 
 
