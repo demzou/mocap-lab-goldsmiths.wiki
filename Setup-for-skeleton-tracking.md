@@ -28,6 +28,7 @@ The actor should now be visible in the `Perspective View`.
 
 <img width="343" alt="image" src="https://user-images.githubusercontent.com/51993947/207158521-351cdbd2-3f85-439a-98ae-1297d0754fb5.png">
 
+**Repeat for each actor present in the room.**
 
 
 # Recalibrating skeleton
@@ -38,7 +39,9 @@ In some cases, you will want to readjust the skeleton calibration. This is usefu
 
 <img width="382" alt="image" src="https://user-images.githubusercontent.com/51993947/207159735-6a81e3b3-6e6f-49d0-a38d-9acbd71b4331.png">
 
-2. Do a right click and select `Skeletons` > `Recalibrate from Markers`
+2. Ask the actor to place themselves in a **T-pose**
+
+3. Right-click and select `Skeletons` > `Recalibrate from Markers`
 
 <img width="692" alt="image" src="https://user-images.githubusercontent.com/51993947/207159974-bea4d8e9-aadd-4ad5-ade0-5698219fdbf5.png">
 
@@ -46,4 +49,12 @@ In some cases, you will want to readjust the skeleton calibration. This is usefu
 
 
 # Properties panel and views
+
+You can use the `Properties` pane to change the appearance of the skeleton in the `Perspective View`. This is particularly useful when tracking several people in the room.
+
+<img width="1064" alt="image" src="https://user-images.githubusercontent.com/51993947/207160438-90c66f36-41db-4c10-b0a3-4b952ab6cc54.png">
+
+<img width="890" alt="image" src="https://user-images.githubusercontent.com/51993947/207160755-c1abe935-dd59-4d65-9cb0-3ded85fa55de.png">
+
+
 
