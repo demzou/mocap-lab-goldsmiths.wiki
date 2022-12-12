@@ -1,5 +1,5 @@
 **CAPTURING**
-* [TO DO Motive UI overview](https://github.com/demzou/mocap-lab-goldsmiths/wiki/%5BTO-DO%5D-Motive---UI-overview)
+* [(TO DO) Motive UI overview](https://github.com/demzou/mocap-lab-goldsmiths/wiki/%5BTO-DO%5D-Motive---UI-overview)
 * [Calibration](https://github.com/demzou/mocap-lab-goldsmiths/wiki/Calibration)
 * [Setup for skeleton tracking](https://github.com/demzou/mocap-lab-goldsmiths/wiki/Setup-for-skeleton-capture)
 * [Recording](https://github.com/demzou/mocap-lab-goldsmiths/wiki/Recording)
