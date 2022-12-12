@@ -14,7 +14,8 @@ This will determine how many markers need to be placed on the suit. By default, 
 _The model can be turned around by using a right click on the mouse and dragging it around._
 
 <img width="341" alt="image" src="https://user-images.githubusercontent.com/51993947/207157874-d56d4455-8fc7-4fc6-bde1-7703f470fa60.png">
-![image](https://user-images.githubusercontent.com/51993947/207158767-9726fc64-ad12-4368-a567-d4ce600c1db0.png)
+<img width="309" alt="image" src="https://user-images.githubusercontent.com/51993947/207159199-fe2b8148-7cb7-4d60-a0c6-d9f24b43084f.png">
+
 
 
 4. Check how many markers the system can see. The number on the left should match the expected number of markers.
@@ -29,7 +30,20 @@ The actor should now be visible in the `Perspective View`.
 
 
 
-# Recalibrate from marker
+# Recalibrating skeleton
+
+In some cases, you will want to readjust the skeleton calibration. This is useful when the mocap suit gets swapped between actors with different body sizes or if the markers have been repositioned.
+
+1. Make sure the marker selection is turned on and then select all the markers visible in the `Perspective View`.
+
+<img width="382" alt="image" src="https://user-images.githubusercontent.com/51993947/207159735-6a81e3b3-6e6f-49d0-a38d-9acbd71b4331.png">
+
+2. Do a right click and select `Skeletons` > `Recalibrate from Markers`
+
+<img width="692" alt="image" src="https://user-images.githubusercontent.com/51993947/207159974-bea4d8e9-aadd-4ad5-ade0-5698219fdbf5.png">
+
+
 
 
 # Properties panel and views
+
