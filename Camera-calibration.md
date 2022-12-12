@@ -12,7 +12,7 @@ Calibration is usually only necessary when "something goes wrong" in the capture
 
 **If any of the above doesn't seem right, you should be doing a new calibration as follow**
 
-_If the calibration pan is not visible, go to `View > Camera Calibration`_
+_If the calibration pane is not visible, go to `View > Camera Calibration`_
 
 
 
@@ -23,7 +23,7 @@ Masks allow you to tell Motive to ignore any light spills or shiny objects that 
 ### Automated masking
 
 1. Make sure that no markers are visible in the room (eg close the box full of markers and hide any of the suits)
-2. Check what is visible in the `Camera Preview` pan
+2. Check what is visible in the `Camera Preview` pane
 3. In the Calibration tab, click on `Mask Visible`
 
 <img width="1186" alt="image" src="https://user-images.githubusercontent.com/51993947/207137283-7ef499e5-48e2-4dcf-8270-d9ee1b7d57d9.png">
